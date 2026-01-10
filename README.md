@@ -56,6 +56,7 @@ A comprehensive boilerplate template for building professional software projects
 - **[Codebase Summary](./docs/codebase-summary.md)** - High-level overview of project structure, technologies, and components
 - **[Code Standards](./docs/code-standards.md)** - Coding standards, naming conventions, and best practices
 - **[System Architecture](./docs/system-architecture.md)** - Detailed architecture documentation, component interactions, and data flow
+- **[Settings & Configuration Guide](./docs/settings-guide.md)** - Complete guide to environment variables, Claude settings, MCP servers, and notification hooks
 - **[Commands Reference](./guide/COMMANDS.md)** - Complete guide to all available slash commands
 
 ### 📖 Additional Resources
@@ -313,6 +314,8 @@ This project includes several Gemini-powered skills that require a Google Gemini
 - **gemini-image-gen** - AI image generation
 - **gemini-vision** - Image analysis and vision capabilities
 
+> 📖 **For complete configuration details, see the [Settings & Configuration Guide](./docs/settings-guide.md)**
+
 ### API Key Setup
 
 The Gemini skills check for `GEMINI_API_KEY` in the following order (priority from highest to lowest):
@@ -393,6 +396,8 @@ claude "What objects are in this image: photo.jpg"
 ## Model Context Protocol (MCP)
 
 ✍️ Please read [my technical blog article about MCP here](https://faafospecialist.substack.com/p/claude-code-solution-to-use-mcp-servers).
+
+> 📖 **For complete MCP configuration details, see the [Settings & Configuration Guide](./docs/settings-guide.md#mcp-server-configuration)**
 
 ### Pre-requisites
 
