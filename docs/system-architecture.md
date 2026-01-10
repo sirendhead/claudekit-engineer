@@ -362,6 +362,8 @@ Planner incorporates into plan
 
 #### 6.2 MCP (Model Context Protocol) Integration
 
+> **Configuration Guide**: See [Settings & Configuration Guide](./settings-guide.md#mcp-server-configuration) for complete MCP setup instructions.
+
 **Available MCP Servers**:
 
 **docs-seeker** skill (Documentation):
@@ -665,6 +667,8 @@ Generate Summary        │
 - Clean handoffs
 
 ### Secret Management
+
+> **Configuration Guide**: See [Settings & Configuration Guide](./settings-guide.md#environment-variables) for detailed environment setup and priority order.
 
 **Environment Variables**:
 ```
