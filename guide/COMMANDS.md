@@ -11,6 +11,7 @@ A comprehensive guide to all available slash commands in ClaudeKit Engineer.
 - [Documentation Commands](#documentation-commands)
 - [Fix & Debug Commands](#fix--debug-commands)
 - [Git Commands](#git-commands)
+- [GitHub Commands](#github-commands)
 - [Planning Commands](#planning-commands)
 - [Integration Commands](#integration-commands)
 
@@ -1068,6 +1069,38 @@ Commands are stored in `.claude/commands/` directory and can be customized for y
 
 ---
 
+## GitHub Commands
+
+### `/github:subscribe:list`
+
+**Description**: List GitHub repositories you are subscribed to (watching).
+
+**Usage**:
+```bash
+/github:subscribe:list
+```
+
+**What it does**:
+- Checks for `gh` CLI availability
+- Fetches all watched repositories via GitHub API (`/user/subscriptions`)
+- Sorts results alphabetically by repository name
+- Displays results as a formatted table with repository name, visibility, and description
+- Shows a summary count of watched repositories
+
+**Examples**:
+```bash
+/github:subscribe:list
+```
+
+**Output**:
+- Formatted table of watched repositories
+- Summary count (e.g., "Watching 12 repositories")
+- Friendly message if not watching any repositories
+
+**Requirements**: Requires `gh` CLI installed and authenticated. Run `gh auth login` if needed.
+
+---
+
 ## Planning Commands
 
 ### `/plan:ci`
@@ -1228,6 +1261,9 @@ Commands are stored in `.claude/commands/` directory and can be customized for y
 - Use `/docs:init` for first-time setup
 - Use `/docs:update` for comprehensive updates
 - Use `/docs:summarize` for quick summary updates
+
+**For GitHub**:
+- Use `/github:subscribe:list` to view watched repositories
 
 ### Command Chaining
 
